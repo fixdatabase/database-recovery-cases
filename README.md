@@ -14,6 +14,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [Read in English](sybase-ase-xiaoxuntong.md) · [中文版](sybase-ase-xiaoxuntong.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+## SQL Anywhere
+
+### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
+
+**SQL Anywhere 12.0** · 500 MB · `.harma` · 2021-01-27
+
+[Read in English](sql-anywhere-12-harma-500mb.md) · [中文版](sql-anywhere-12-harma-500mb.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+
 ## Reporting a similar incident
 
 Include the exact database build, the file size and a redacted error message. Keep customer records, database files and credentials out of public issues.

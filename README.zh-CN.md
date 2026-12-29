@@ -14,6 +14,14 @@
 
 [阅读中文全文](sybase-ase-xiaoxuntong.zh-CN.md) · [English](sybase-ase-xiaoxuntong.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+## SQL Anywhere
+
+### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)
+
+**SQL Anywhere 12.0** · 500 MB · `.harma` · 2021-01-27
+
+[阅读中文全文](sql-anywhere-12-harma-500mb.zh-CN.md) · [English](sql-anywhere-12-harma-500mb.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+
 ## 遇到相似故障
 
 咨询时请提供数据库完整版本号、文件大小和脱敏后的报错信息。请勿在公开讨论中上传客户记录、数据库文件或账号凭据。
