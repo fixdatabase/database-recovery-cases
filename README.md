@@ -22,6 +22,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [Read in English](sql-anywhere-12-harma-500mb.md) · [中文版](sql-anywhere-12-harma-500mb.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
 
+### [Understanding SQL Anywhere 8 assertion 200601](sql-anywhere-8-200601.md)
+
+**SQL Anywhere 8.0** · 175 MB · 2021-03-07
+
+![Assertion 200601 at startup](sql-anywhere-8-200601-fig1.png)
+
+[Read in English](sql-anywhere-8-200601.md) · [中文版](sql-anywhere-8-200601.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+
 ## Reporting a similar incident
 
 Include the exact database build, the file size and a redacted error message. Keep customer records, database files and credentials out of public issues.

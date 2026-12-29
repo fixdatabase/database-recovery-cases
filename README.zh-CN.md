@@ -22,6 +22,14 @@
 
 [阅读中文全文](sql-anywhere-12-harma-500mb.zh-CN.md) · [English](sql-anywhere-12-harma-500mb.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
+### [如何读懂 SQL Anywhere 8 断言 200601](sql-anywhere-8-200601.zh-CN.md)
+
+**SQL Anywhere 8.0** · 175 MB · 2021-03-07
+
+![断言 200601 错误截图](sql-anywhere-8-200601-fig1.png)
+
+[阅读中文全文](sql-anywhere-8-200601.zh-CN.md) · [English](sql-anywhere-8-200601.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+
 ## 遇到相似故障
 
 咨询时请提供数据库完整版本号、文件大小和脱敏后的报错信息。请勿在公开讨论中上传客户记录、数据库文件或账号凭据。
