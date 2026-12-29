@@ -1,6 +1,6 @@
 # SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records
 
-[Case index](README.md) · [简体中文](sql-anywhere-12-harma-500mb.zh-CN.md) · [Original WeChat article](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483760&idx=1&sn=d0357d1b80f55eeaf1e13699fbb7a605&chksm=f46a4f47c31dc65127c2008221903b266eacb2a92b365d1d8bfab823b18d1e695cfbcd46bfdb#rd) · 2026-12-29 · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+[Case index](README.md) · [简体中文](sql-anywhere-12-harma-500mb.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
 
 ![SQL Anywhere 12.0 case cover](sql-anywhere-12-harma-500mb-cover.png)
 
@@ -31,5 +31,3 @@ Counting every `(null)` as lost data would be misleading. Check the field defini
 ## Where did the 99% figure come from?
 
 **The project record reports a 99% data recovery rate for this case.** Figure 2 shows only a sample of the records. It gives no complete counts from before and after recovery, so the visible rows cannot establish that percentage. The customer was satisfied with the result and confirmed that the new database was ready to use.
-
-Source: [SQL Anywhere 12.0 recovery case published by Beijing Yuhan Data Technology Co., Ltd. on January 27, 2021](https://www.fixdatabase.com/news/26).

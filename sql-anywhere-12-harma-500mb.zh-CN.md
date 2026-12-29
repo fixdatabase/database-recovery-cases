@@ -1,6 +1,6 @@
 # SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录
 
-[案例目录](README.zh-CN.md) · [English](sql-anywhere-12-harma-500mb.md) · [微信公众号原文](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483760&idx=1&sn=d0357d1b80f55eeaf1e13699fbb7a605&chksm=f46a4f47c31dc65127c2008221903b266eacb2a92b365d1d8bfab823b18d1e695cfbcd46bfdb#rd) · 2026-12-29 · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+[案例目录](README.zh-CN.md) · [English](sql-anywhere-12-harma-500mb.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
 ![SQL Anywhere 12.0 案例封面](sql-anywhere-12-harma-500mb-cover.png)
 
@@ -31,5 +31,3 @@
 ## 99% 这个数字从哪里来？
 
 **99% 是这次项目记录的数据恢复率。** 图 2 只展示了部分记录，没有给出恢复前后的全量统计，无法用截图中的行数反推出这一比例。客户对交付结果表示满意，确认新库可直接使用。
-
-案例来源为[北京雨翰数据技术有限公司，2021 年 1 月 27 日发布的 SQL Anywhere 12.0 恢复案例](https://www.fixdatabase.com/news/26)。

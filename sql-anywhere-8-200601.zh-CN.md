@@ -1,6 +1,6 @@
 # 如何读懂 SQL Anywhere 8 断言 200601
 
-[案例目录](README.zh-CN.md) · [English](sql-anywhere-8-200601.md) · [微信公众号原文](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483765&idx=1&sn=6682645a674e9950eefd4275e09492c6&chksm=f46a4f42c31dc654a58f48e644fde72c6816a236c3e3129cd8716e9edeab375fd198278c5e24#rd) · 2026-12-29 · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+[案例目录](README.zh-CN.md) · [English](sql-anywhere-8-200601.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
 一套 175 MB 的 SQL Anywhere 8.0 数据库无法打开。启动时的错误框里，除了断言编号，还有一行关于“页”和“记录”的提示。读懂这行提示，有助于区分报错描述的现象和现场查明的原因。
 
@@ -32,5 +32,3 @@
 ## 本案的恢复结果
 
 原案记载，本次数据恢复率为 **100%**，客户确认恢复后的数据库可直接使用。报表中的行数只对应当次查询，不能用它推算整个数据库的恢复率。
-
-[北京雨翰数据技术有限公司 · SQL Anywhere 8.0 数据库恢复案例（2021 年 3 月 7 日）](https://www.fixdatabase.com/news/43)
