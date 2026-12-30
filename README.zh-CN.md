@@ -12,7 +12,7 @@
 
 压缩备份还原到 98% 时中断。工程师用 32 GiB 样本核对教师表的字段和索引，再从受损压缩备份中提取核心业务表。
 
-[阅读中文全文](sybase-ase-xiaoxuntong.zh-CN.md) · [English](sybase-ase-xiaoxuntong.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+[English](sybase-ase-xiaoxuntong.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
 ### [ASE 日志里有 online，业务库就能用了吗？](sybase-ase-aix-jxc-269gb.zh-CN.md)
 
@@ -20,7 +20,7 @@
 
 ![AIX 上 ASE 的启动和恢复日志](sybase-ase-aix-jxc-269gb-fig1.png)
 
-[阅读中文全文](sybase-ase-aix-jxc-269gb.zh-CN.md) · [English](sybase-ase-aix-jxc-269gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+[English](sybase-ase-aix-jxc-269gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
 ### [ASE 启动日志里的 master 恢复失败怎么看？](sybase-ase-aix-master-200gb.zh-CN.md)
 
@@ -28,7 +28,7 @@
 
 ![Sybase ASE 启动日志中的 master 库错误](sybase-ase-aix-master-200gb-cover.png)
 
-[阅读中文全文](sybase-ase-aix-master-200gb.zh-CN.md) · [English](sybase-ase-aix-master-200gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+[English](sybase-ase-aix-master-200gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
 ## SQL Anywhere
 
@@ -36,7 +36,7 @@
 
 **SQL Anywhere 12.0** · 500 MB · `.harma` · 2021-01-27
 
-[阅读中文全文](sql-anywhere-12-harma-500mb.zh-CN.md) · [English](sql-anywhere-12-harma-500mb.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+[English](sql-anywhere-12-harma-500mb.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
 ### [如何读懂 SQL Anywhere 8 断言 200601](sql-anywhere-8-200601.zh-CN.md)
 
@@ -44,7 +44,7 @@
 
 ![断言 200601 错误截图](sql-anywhere-8-200601-fig1.png)
 
-[阅读中文全文](sql-anywhere-8-200601.zh-CN.md) · [English](sql-anywhere-8-200601.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+[English](sql-anywhere-8-200601.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
 ## 遇到相似故障
 

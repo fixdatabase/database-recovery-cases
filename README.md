@@ -12,7 +12,7 @@ FixDatabase case notes document the failure, the files available to engineers, t
 
 The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher table’s columns and indexes before extracting core tables from the damaged compressed backup.
 
-[Read in English](sybase-ase-xiaoxuntong.md) · [中文版](sybase-ase-xiaoxuntong.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+[中文版](sybase-ase-xiaoxuntong.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
 ### [Does “online” in the ASE log mean the application database is ready?](sybase-ase-aix-jxc-269gb.md)
 
@@ -20,7 +20,7 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 ![ASE startup and recovery log on AIX](sybase-ase-aix-jxc-269gb-fig1.png)
 
-[Read in English](sybase-ase-aix-jxc-269gb.md) · [中文版](sybase-ase-aix-jxc-269gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+[中文版](sybase-ase-aix-jxc-269gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
 ### [How to read a master database recovery failure in the ASE startup log](sybase-ase-aix-master-200gb.md)
 
@@ -28,7 +28,7 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 ![Master database error in the Sybase ASE startup log](sybase-ase-aix-master-200gb-cover.png)
 
-[Read in English](sybase-ase-aix-master-200gb.md) · [中文版](sybase-ase-aix-master-200gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+[中文版](sybase-ase-aix-master-200gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
 ## SQL Anywhere
 
@@ -36,7 +36,7 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 **SQL Anywhere 12.0** · 500 MB · `.harma` · 2021-01-27
 
-[Read in English](sql-anywhere-12-harma-500mb.md) · [中文版](sql-anywhere-12-harma-500mb.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+[中文版](sql-anywhere-12-harma-500mb.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
 
 ### [Understanding SQL Anywhere 8 assertion 200601](sql-anywhere-8-200601.md)
 
@@ -44,7 +44,7 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 ![Assertion 200601 at startup](sql-anywhere-8-200601-fig1.png)
 
-[Read in English](sql-anywhere-8-200601.md) · [中文版](sql-anywhere-8-200601.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+[中文版](sql-anywhere-8-200601.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
 
 ## Reporting a similar incident
 
