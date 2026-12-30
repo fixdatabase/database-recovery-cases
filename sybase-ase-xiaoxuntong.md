@@ -1,6 +1,6 @@
 # Recovering a telecom operator’s damaged 1.2 TB Sybase ASE database for Xiaoxuntong
 
-[Case index](README.md) · [简体中文](sybase-ase-xiaoxuntong.zh-CN.md) · [Original WeChat article](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483755&idx=1&sn=6dca28a8da6f11aec4798bd48f6fc81c&chksm=f46a4f5cc31dc64a1dfb48c426256535f5895bc2a3ca9eae4874dc5738cb2c0f49f27f764d1d#rd) · 2026-12-29 · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+[Case index](README.md) · [简体中文](sybase-ase-xiaoxuntong.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
 ![Xiaoxuntong database recovery case cover](public-Sybase-ASE-2013-Case-Recovery.png)
 

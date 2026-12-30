@@ -1,6 +1,6 @@
 # 某运营商校讯通 1.2TB Sybase ASE 数据库损坏恢复案例
 
-[案例目录](README.zh-CN.md) · [English](sybase-ase-xiaoxuntong.md) · [微信公众号原文](https://mp.weixin.qq.com/s?__biz=MzY5NjU1NjM3Ng==&mid=2247483755&idx=1&sn=6dca28a8da6f11aec4798bd48f6fc81c&chksm=f46a4f5cc31dc64a1dfb48c426256535f5895bc2a3ca9eae4874dc5738cb2c0f49f27f764d1d#rd) · 2026-12-29 · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+[案例目录](README.zh-CN.md) · [English](sybase-ase-xiaoxuntong.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
 ![校讯通数据库恢复案例封面](public-Sybase-ASE-2013-Case-Recovery.png)
 
