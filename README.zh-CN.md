@@ -22,6 +22,14 @@
 
 [阅读中文全文](sybase-ase-aix-jxc-269gb.zh-CN.md) · [English](sybase-ase-aix-jxc-269gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [ASE 启动日志里的 master 恢复失败怎么看？](sybase-ase-aix-master-200gb.zh-CN.md)
+
+**Sybase ASE 12.5.2** · AIX · 200 GB
+
+![Sybase ASE 启动日志中的 master 库错误](sybase-ase-aix-master-200gb-cover.png)
+
+[阅读中文全文](sybase-ase-aix-master-200gb.zh-CN.md) · [English](sybase-ase-aix-master-200gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)

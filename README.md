@@ -22,6 +22,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [Read in English](sybase-ase-aix-jxc-269gb.md) · [中文版](sybase-ase-aix-jxc-269gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [How to read a master database recovery failure in the ASE startup log](sybase-ase-aix-master-200gb.md)
+
+**Sybase ASE 12.5.2** · AIX · 200 GB
+
+![Master database error in the Sybase ASE startup log](sybase-ase-aix-master-200gb-cover.png)
+
+[Read in English](sybase-ase-aix-master-200gb.md) · [中文版](sybase-ase-aix-master-200gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
