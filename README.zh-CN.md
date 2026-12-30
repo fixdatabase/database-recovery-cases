@@ -14,6 +14,14 @@
 
 [阅读中文全文](sybase-ase-xiaoxuntong.zh-CN.md) · [English](sybase-ase-xiaoxuntong.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [ASE 日志里有 online，业务库就能用了吗？](sybase-ase-aix-jxc-269gb.zh-CN.md)
+
+**Sybase ASE 12.5.4** · AIX · 269 GB · JXC
+
+![AIX 上 ASE 的启动和恢复日志](sybase-ase-aix-jxc-269gb-fig1.png)
+
+[阅读中文全文](sybase-ase-aix-jxc-269gb.zh-CN.md) · [English](sybase-ase-aix-jxc-269gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)

@@ -14,6 +14,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [Read in English](sybase-ase-xiaoxuntong.md) · [中文版](sybase-ase-xiaoxuntong.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [Does “online” in the ASE log mean the application database is ready?](sybase-ase-aix-jxc-269gb.md)
+
+**Sybase ASE 12.5.4** · AIX · 269 GB · JXC
+
+![ASE startup and recovery log on AIX](sybase-ase-aix-jxc-269gb-fig1.png)
+
+[Read in English](sybase-ase-aix-jxc-269gb.md) · [中文版](sybase-ase-aix-jxc-269gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
