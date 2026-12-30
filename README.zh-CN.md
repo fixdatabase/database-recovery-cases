@@ -30,6 +30,14 @@
 
 [English](sybase-ase-aix-master-200gb.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [ASE 设备文件大小相同，能当成副本吗？](sybase-ase-windows-his-raid.zh-CN.md)
+
+**Sybase ASE 12.5.2** · Windows · 60 GB · HIS · RAID
+
+![设备文件大小对照](sybase-ase-windows-his-raid-cover.png)
+
+[English](sybase-ase-windows-his-raid.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)

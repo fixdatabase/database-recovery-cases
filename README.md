@@ -30,6 +30,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [中文版](sybase-ase-aix-master-200gb.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [Are ASE device files of the same size copies of each other?](sybase-ase-windows-his-raid.md)
+
+**Sybase ASE 12.5.2** · Windows · 60 GB · HIS · RAID
+
+![Device file sizes](sybase-ase-windows-his-raid-cover.png)
+
+[中文版](sybase-ase-windows-his-raid.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
