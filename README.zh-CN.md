@@ -46,6 +46,14 @@
 
 [English](sybase-ase-3401-checkpoint-makop.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [ASE 报错 1142 和 1108，怎样对照排查？](sybase-ase-raid-1142-1108.zh-CN.md)
+
+**Sybase ASE 12.5.1** · Windows · 36 GB · RAID · `interfaces`
+
+![医保接口库的设备文件列表](sybase-ase-raid-1142-1108-cover.png)
+
+[English](sybase-ase-raid-1142-1108.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)

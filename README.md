@@ -46,6 +46,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [中文版](sybase-ase-3401-checkpoint-makop.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [How to investigate ASE errors 1142 and 1108 together](sybase-ase-raid-1142-1108.md)
+
+**Sybase ASE 12.5.1** · Windows · 36 GB · RAID · `interfaces`
+
+![Device files for the health insurance interface database](sybase-ase-raid-1142-1108-cover.png)
+
+[中文版](sybase-ase-raid-1142-1108.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
