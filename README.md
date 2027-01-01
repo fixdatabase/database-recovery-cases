@@ -54,6 +54,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [中文版](sql-anywhere-8-200601.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
 
+### [What does 0x100 mean in a SQL Anywhere error?](sql-anywhere-8-power-loss-0x100.md)
+
+**SQL Anywhere 8.0** · 10 MB · `page = 0x100`
+
+![SQL Anywhere 8 startup error after a power loss](sql-anywhere-8-power-loss-0x100-fig1.png)
+
+[中文版](sql-anywhere-8-power-loss-0x100.zh-CN.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB)
+
 ## Reporting a similar incident
 
 Include the exact database build, the file size and a redacted error message. Keep customer records, database files and credentials out of public issues.

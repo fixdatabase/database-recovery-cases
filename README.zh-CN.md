@@ -54,6 +54,14 @@
 
 [English](sql-anywhere-8-200601.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
+### [SQL Anywhere 报错中的 0x100 是什么？](sql-anywhere-8-power-loss-0x100.zh-CN.md)
+
+**SQL Anywhere 8.0** · 10 MB · `page = 0x100`
+
+![掉电后 SQL Anywhere 8 启动报错](sql-anywhere-8-power-loss-0x100-fig1.png)
+
+[English](sql-anywhere-8-power-loss-0x100.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+
 ## 遇到相似故障
 
 咨询时请提供数据库完整版本号、文件大小和脱敏后的报错信息。请勿在公开讨论中上传客户记录、数据库文件或账号凭据。
