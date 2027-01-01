@@ -38,6 +38,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [中文版](sybase-ase-windows-his-raid.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [ASE error 3401: What does the checkpoint message tell us?](sybase-ase-3401-checkpoint-makop.md)
+
+**Sybase ASE 12.5.2** · Windows · About 20 GB · Three application databases
+
+![Selecting a set of books in Qixiang software](sybase-ase-3401-checkpoint-makop-cover.png)
+
+[中文版](sybase-ase-3401-checkpoint-makop.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)

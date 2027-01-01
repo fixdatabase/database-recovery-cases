@@ -38,6 +38,14 @@
 
 [English](sybase-ase-windows-his-raid.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [ASE 报错 3401，检查点提示说明了什么？](sybase-ase-3401-checkpoint-makop.zh-CN.md)
+
+**Sybase ASE 12.5.2** · Windows · 约 20 GB · 三个业务库
+
+![启翔软件登录时选择账套](sybase-ase-3401-checkpoint-makop-cover.png)
+
+[English](sybase-ase-3401-checkpoint-makop.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)
