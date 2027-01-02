@@ -86,6 +86,14 @@
 
 [English](sql-anywhere-8-power-loss-0x100.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
 
+### [SQL Anywhere 断言 101412 怎么读？](sql-anywhere-8-101412.zh-CN.md)
+
+**SQL Anywhere 8.0** · 198 MB · `Assertion failed: 101412`
+
+![金店通后台管理主界面](sql-anywhere-8-101412-fig2.png)
+
+[English](sql-anywhere-8-101412.md) · [ReadASADB](https://github.com/fixdatabase/ReadASADB/blob/main/README.zh-CN.md)
+
 ## 遇到相似故障
 
 咨询时请提供数据库完整版本号、文件大小和脱敏后的报错信息。请勿在公开讨论中上传客户记录、数据库文件或账号凭据。
