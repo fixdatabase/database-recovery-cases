@@ -54,6 +54,14 @@
 
 [English](sybase-ase-raid-1142-1108.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
 
+### [两组 ASE 设备文件，为什么涉及三个业务库？](sybase-ase-eking-goldtop.zh-CN.md)
+
+**Sybase ASE 12.5.4** · Windows · 38 GB · `.eking` · GOLDTOP ERP
+
+![GOLDTOP ERP 登录界面](sybase-ase-eking-goldtop-cover.png)
+
+[English](sybase-ase-eking-goldtop.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice/blob/main/README.zh-CN.md)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 恢复案例：从 HARMA 文件清单到业务表记录](sql-anywhere-12-harma-500mb.zh-CN.md)

@@ -54,6 +54,14 @@ The restore stopped at 98%. Engineers used a 32 GiB sample to verify the teacher
 
 [中文版](sybase-ase-raid-1142-1108.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
 
+### [Why did two sets of ASE device files involve three business databases?](sybase-ase-eking-goldtop.md)
+
+**Sybase ASE 12.5.4** · Windows · 38 GB · `.eking` · GOLDTOP ERP
+
+![GOLDTOP ERP login screen](sybase-ase-eking-goldtop-cover.png)
+
+[中文版](sybase-ase-eking-goldtop.zh-CN.md) · [ReadSybDevice](https://github.com/fixdatabase/ReadSybDevice)
+
 ## SQL Anywhere
 
 ### [SQL Anywhere 12.0 recovery case: From the HARMA file listing to business records](sql-anywhere-12-harma-500mb.md)
